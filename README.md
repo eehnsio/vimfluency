@@ -1,6 +1,6 @@
 # vimfluency
 
-Learn Vim by doing. Interactive exercises for React developers: navigate code, search and replace, edit with motions and text objects, in a real Vim editor in the browser.
+Learn Vim by doing. Interactive exercises for React developers: navigate code, search and replace, edit with motions and text objects, in a browser editor with Vim emulation (CodeMirror).
 
 Everything runs client side. There is no backend.
 
